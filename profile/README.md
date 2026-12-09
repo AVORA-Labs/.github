@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero.svg" width="100%" alt="AVORA Labs — Where Light Begins" />
+  <img src="assets/hero.gif" width="100%" alt="AVORA Labs — Where Light Begins" />
   <h2>Kiến tạo hôm nay. Mở lối ngày mai.</h2>
   <p><em>Engineering today. Enabling tomorrow.</em></p>
   <p>Kết nối phần mềm, dữ liệu và trí tuệ nhân tạo để đơn giản hóa cách doanh nghiệp vận hành.</p>
